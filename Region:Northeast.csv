@@ -1,0 +1,9 @@
+Region,Smoking Status,Parental Status,Average Insurance Cost,Notes
+Northeast,All,All,$13406.38,"Average for the entire region"
+Northeast,Non-Smoker,All,$9165.53,"Average for all non-smokers"
+Northeast,Non-Smoker,At least one child,$10138.19,
+Northeast,Non-Smoker,No children,$8072.29,
+Northeast,Smoker,All,$29673.54,"Average for all smokers"
+Northeast,Smoker,No children,$28167.03,
+Northeast,Smoker,At least one child,$30628.88,
+Northeast,Smoker vs Non-Smoker,All,$20508.00,"Additional average cost for smokers"§

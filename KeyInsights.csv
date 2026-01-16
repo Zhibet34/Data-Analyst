@@ -1,0 +1,5 @@
+Metric,Northeast,Southeast,Difference,Notes
+Non-smoker Average,$9165.53,$8032.22,-$1133.31,Base for premium calculation
+Smoker Average,$29673.54,$34845.00,$5171.46,Smoker cost difference
+Smoker Premium,$20508.00,$26812.78,$6304.78,"Cost difference: Smoker - Non-smoker"
+Premium Percentage,223.9%,334.1%,+110.2%,"Premium as % of non-smoker cost"
